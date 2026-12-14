@@ -1,7 +1,7 @@
 sentence-transformers==5.2.3
 pandas==2.3.3
 openpyxl==3.1.5
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 openai==2.21.0
 ollama==0.6.1
 pypandoc==1.16.2
